@@ -81,7 +81,7 @@ video { width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: var(
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js"></script>
 <script>
-const v = document.getElementById('v'), src = 'film/index.m3u8', MARKS = [[0, "Chapter 1"], [812, "Chapter 2: The Imagined Order"], [2611, "Chapter 3: The Seven"], [3510, "Chapter 4: Asteria"], [4256, "Chapter 5: Pandora&#x27;s Box"], [5381, "Chapter 6: The Spirit Realm"], [6203, "Chapter 7: The Dark Voyager"]];
+const v = document.getElementById('v'), src = 'film/index.m3u8', MARKS = [[0, "Chapter 1"], [865, "Chapter 2: The Imagined Order"], [2785, "Chapter 3: The Seven"], [3732, "Chapter 4: Asteria"], [4545, "Chapter 5: Pandora&#x27;s Box"], [5697, "Chapter 6: The Spirit Realm"], [6572, "Chapter 7: The Dark Voyager"]];
 if (v.canPlayType('application/vnd.apple.mpegurl')) v.src = src;
 else if (window.Hls && Hls.isSupported()) { const h = new Hls(); h.loadSource(src); h.attachMedia(v); }
 document.getElementById('marks').innerHTML = MARKS.map(([t, name]) => `<button data-t="${t}"><span class="tag">${Math.floor(t / 3600)}:${String(Math.floor(t / 60) % 60).padStart(2, '0')}:${String(t % 60).padStart(2, '0')}</span>${name}</button>`).join('');
